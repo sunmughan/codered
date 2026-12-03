@@ -113,3 +113,11 @@ One major point of difference between between CodeRed and stock Wagtail is the a
 
 ## Contact
 We would love to hear your questions, comments, and feedback. Contact us on GitHub or at info@coderedcorp.com.
+
+---
+
+## Author
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
